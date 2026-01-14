@@ -1,0 +1,13 @@
+{
+    "name": "Bob",
+    "address": "1014 Orange St",
+    "Languages": [
+        "SQL",
+        "Java",
+        "Fortran"
+    ],
+    "Hello": {
+        "class": "Hello",
+        "msg": "Hello"
+    }
+}

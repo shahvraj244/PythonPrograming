@@ -1,0 +1,65 @@
+[
+    {
+        "cmp_name": "Campaign_18-31",
+        "cmp_budget": 677436,
+        "cmp_spent": 115911,
+        "user": {
+            "name": "Alice",
+            "age": 22
+        }
+    },
+    {
+        "cmp_name": "Campaign_22-28",
+        "cmp_budget": 163159,
+        "cmp_spent": 160200,
+        "user": {
+            "name": "Alice",
+            "age": 22
+        }
+    },
+    {
+        "cmp_name": "Campaign_23-39",
+        "cmp_budget": 75361,
+        "cmp_spent": 25088,
+        "user": {
+            "name": "Bob",
+            "age": 35
+        }
+    },
+    {
+        "cmp_name": "Campaign_47-50",
+        "cmp_budget": 195377,
+        "cmp_spent": 19697,
+        "user": {
+            "name": "Chris",
+            "age": 50
+        }
+    },
+    {
+        "cmp_name": "Campaign_44-58",
+        "cmp_budget": 954658,
+        "cmp_spent": 92617,
+        "user": {
+            "name": "Chris",
+            "age": 50
+        }
+    },
+    {
+        "cmp_name": "Campaign_44-50",
+        "cmp_budget": 120389,
+        "cmp_spent": 20173,
+        "user": {
+            "name": "Chris",
+            "age": 50
+        }
+    },
+    {
+        "cmp_name": "Campaign_46-51",
+        "cmp_budget": 970538,
+        "cmp_spent": 176519,
+        "user": {
+            "name": "Chris",
+            "age": 50
+        }
+    }
+]

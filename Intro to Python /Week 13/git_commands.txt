@@ -1,0 +1,17 @@
+git init - initializes a new git repository
+
+git status - shows status of changes 
+
+git add - add files to the staging area
+
+git commit - save changes 
+
+git log - shows commit history
+
+git diff <file> - shows unstaged changes 
+
+git restore <file> - discards changes for a file 
+
+git branch = list all branches 
+
+git checkout-b checking out branches and switching files in your working directory
